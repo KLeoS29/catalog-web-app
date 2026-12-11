@@ -1,0 +1,1 @@
+export const MAX_PRODUCT_PRICE = 99999999.99;
